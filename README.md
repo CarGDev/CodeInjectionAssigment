@@ -4,6 +4,7 @@ This project is with aiming to help developers understand and mitigate code inje
 
 ## Project Structure
 
+```
 .
 ├── backend
 │   └── src
@@ -56,6 +57,7 @@ This project is with aiming to help developers understand and mitigate code inje
 │   │   │   ├── Header.module.scss
 │   │   │   └── Login.module.scss
 └── └── └── vite-env.d.ts
+```
 
 ## Endpoints
 
